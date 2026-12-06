@@ -1,0 +1,19 @@
+# gdpr-healthtech-account-deletion-java
+
+> A Spring-style Java example that revokes patient sessions and the account credential during GDPR deletion.
+
+## What this repository proves
+
+User outcome: A runnable deletion decision with patient-safe operational notification.
+Use case: patient account deletion
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `auth.session.list_for_user`
+
+Infrai capabilities used: auth.session.list_for_user, auth.session.revoke, account.keys.revoke
+Runnable entry points: see README.md
+Verification sources: `src/test/java/example/healthcare/AccountDeletionServiceTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
